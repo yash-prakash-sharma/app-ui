@@ -1,0 +1,162 @@
+.file-manager {
+    display: flex;
+    flex-direction: column;
+}
+
+.error-banner {
+    background-color: rgba(239, 68, 68, 0.1);
+    color: var(--color-error);
+    padding: 1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+
+.upload-zone {
+    border: 2px dashed var(--border-color);
+    background-color: var(--bg-surface);
+    cursor: pointer;
+    transition: all var(--transition-normal);
+    text-align: center;
+}
+
+.upload-zone:hover {
+    border-color: var(--color-primary);
+    background-color: var(--bg-surface-hover);
+}
+
+.upload-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.file-list-card {
+    overflow: hidden;
+}
+
+.file-list-header {
+    background-color: var(--bg-base);
+}
+
+.file-grid {
+    display: flex;
+    flex-direction: column;
+}
+
+.file-item {
+    display: flex;
+    align-items: center;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color var(--transition-fast);
+}
+
+.file-item:last-child {
+    border-bottom: none;
+}
+
+.file-item:hover {
+    background-color: var(--bg-surface-hover);
+}
+
+.file-icon-area {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: rgba(99, 102, 241, 0.1);
+    border-radius: var(--radius-sm);
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.file-info-area {
+    flex: 1;
+    min-width: 0;
+}
+
+.file-name {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin-bottom: 0.25rem;
+}
+
+.file-meta {
+    font-size: 0.75rem;
+    color: var(--text-secondary);
+}
+
+.file-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: 1rem;
+}
+
+.action-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+}
+
+.action-btn:hover {
+    background-color: var(--bg-surface);
+    box-shadow: var(--shadow-sm);
+}
+
+.mb-6 {
+    margin-bottom: 1.5rem;
+}
+
+.mb-4 {
+    margin-bottom: 1rem;
+}
+
+.mb-1 {
+    margin-bottom: 0.25rem;
+}
+
+.p-0 {
+    padding: 0 !important;
+}
+
+.p-8 {
+    padding: 2rem;
+}
+
+.px-6 {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+.py-4 {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.mx-auto {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.opacity-20 {
+    opacity: 0.2;
+}
+
+.border-b {
+    border-bottom: 1px solid var(--border-color);
+}

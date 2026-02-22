@@ -1,0 +1,17 @@
+.card {
+    background-color: var(--bg-surface);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    padding: 1.5rem;
+    border: 1px solid var(--border-color);
+    transition: box-shadow var(--transition-normal);
+}
+
+.card:hover {
+    box-shadow: var(--shadow-lg);
+}
+
+/* Enhances the glass panel from index.css */
+.card.glass-panel {
+    border-color: rgba(255, 255, 255, 0.4);
+}
